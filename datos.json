@@ -303,5 +303,12 @@
     "concepto": "Le doy a Carpintero por puertas de villas Paraiso",
     "monto": 5000,
     "cat": "Materiales"
+  },
+  {
+    "id": 41,
+    "fecha": "2026-11-27",
+    "concepto": "Compras en internet, lamparas lavaplatos,etc",
+    "monto": 19884.24,
+    "cat": "Materiales"
   }
 ]
