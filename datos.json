@@ -310,5 +310,12 @@
     "concepto": "Compras en internet, lamparas lavaplatos,etc",
     "monto": 19884.24,
     "cat": "Materiales"
+  },
+  {
+    "id": 42,
+    "fecha": "2026-11-27",
+    "concepto": "Lampara de techo",
+    "monto": 1529.1,
+    "cat": "Materiales"
   }
 ]
