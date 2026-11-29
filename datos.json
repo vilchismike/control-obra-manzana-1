@@ -317,5 +317,12 @@
     "concepto": "Lampara de techo",
     "monto": 1529.1,
     "cat": "Materiales"
+  },
+  {
+    "id": 43,
+    "fecha": "2026-11-28",
+    "concepto": "Le doy a Pascual en Villas Paraiso Para Nomina Arqui",
+    "monto": 17000,
+    "cat": "Mano de obra"
   }
 ]
