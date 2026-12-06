@@ -345,5 +345,12 @@
     "concepto": "Rafa le lleva dinero al Arqui a Vilas paraiso",
     "monto": 14000,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 47,
+    "fecha": "2026-12-05",
+    "concepto": "Rafa le lleva dinero al Arqui a Vilas paraiso para CARPINTERO",
+    "monto": 6000,
+    "cat": "Materiales"
   }
 ]
