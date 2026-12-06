@@ -338,5 +338,12 @@
     "concepto": "Pago de manoja de Puerta para Arqui Villas Paraiso",
     "monto": 807,
     "cat": "Materiales"
+  },
+  {
+    "id": 46,
+    "fecha": "2026-12-04",
+    "concepto": "Rafa le lleva dinero al Arqui a Vilas paraiso",
+    "monto": 14000,
+    "cat": "Mano de obra"
   }
 ]
