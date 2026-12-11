@@ -352,5 +352,12 @@
     "concepto": "Rafa le lleva dinero al Arqui a Vilas paraiso para CARPINTERO",
     "monto": 6000,
     "cat": "Materiales"
+  },
+  {
+    "id": 48,
+    "fecha": "2026-12-08",
+    "concepto": "RAFA Le entrego al Arqui atras de Sams",
+    "monto": 10000,
+    "cat": "Materiales"
   }
 ]
