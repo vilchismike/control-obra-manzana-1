@@ -359,5 +359,12 @@
     "concepto": "RAFA Le entrego al Arqui atras de Sams",
     "monto": 10000,
     "cat": "Materiales"
+  },
+  {
+    "id": 49,
+    "fecha": "2026-12-12",
+    "concepto": "Rafa le lleva dinero al arqui",
+    "monto": 45000,
+    "cat": "Mano de obra"
   }
 ]
