@@ -366,5 +366,12 @@
     "concepto": "Rafa le lleva dinero al arqui",
     "monto": 45000,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 50,
+    "fecha": "2026-12-17",
+    "concepto": "Pago gersa accesorios baños para villas priv 1 Arqui",
+    "monto": 1598,
+    "cat": "Materiales"
   }
 ]
