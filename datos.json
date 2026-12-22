@@ -380,5 +380,12 @@
     "concepto": "Transferencia a la cuenta de Alex Arqui",
     "monto": 10000,
     "cat": "Materiales"
+  },
+  {
+    "id": 52,
+    "fecha": "2026-12-19",
+    "concepto": "Rafa le lleva dinero al Arqui",
+    "monto": 20000,
+    "cat": "Mano de obra"
   }
 ]
