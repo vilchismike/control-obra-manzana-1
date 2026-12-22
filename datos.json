@@ -373,5 +373,12 @@
     "concepto": "Pago gersa accesorios baños para villas priv 1 Arqui",
     "monto": 1598,
     "cat": "Materiales"
+  },
+  {
+    "id": 51,
+    "fecha": "2026-12-18",
+    "concepto": "Transferencia a la cuenta de Alex Arqui",
+    "monto": 10000,
+    "cat": "Materiales"
   }
 ]
