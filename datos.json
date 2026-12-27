@@ -387,5 +387,12 @@
     "concepto": "Rafa le lleva dinero al Arqui",
     "monto": 20000,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 53,
+    "fecha": "2026-12-26",
+    "concepto": "RAFA LE LLEVA DINERO A VILLAS PARAISO AL ARQUI",
+    "monto": 5000,
+    "cat": "Mano de obra"
   }
 ]
